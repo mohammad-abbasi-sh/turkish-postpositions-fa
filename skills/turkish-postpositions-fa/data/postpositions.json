@@ -1,0 +1,1797 @@
+{
+  "meta": {
+    "name": "turkish-postpositions-fa",
+    "version": "1.0.0",
+    "postpositions": 30,
+    "nouns": 156,
+    "verbs": 46,
+    "levels": [
+      "A1",
+      "A2",
+      "B1"
+    ],
+    "note": "Hand-checked A1-B1 Turkish postpositions with Persian glosses. Fields for postpositions: postp=Turkish postposition, case=the case its complement takes (nom=bare noun, dat=dative -(y)A, abl=ablative -DAn), pronoun=the pronoun case required (gen=genitive benim/senin/..., dat=dative bana/sana/..., abl=ablative benden/senden/..., null=this postposition takes no pronoun complement — nouns only), fa=Persian gloss, en=English gloss, level, ex=example sentence, ex_fa=Persian translation, notes=usage notes. kadar has two senses: comparison (nom) and until (dat) — see also_case. Noun fields: tr, fa, level, stem_v=stem before vowel-initial suffixes (softening/doubling/dropping), drop=true when the second-syllable vowel drops, front=true for front-harmony loanwords (saat, hayat), proper=true for proper nouns (apostrophe before suffixes, no plural), special='su' for the irregular noun su. Verb fields: inf, stem, fa, level, yor_stem=stem used before -yor when it differs (gitmek->gidiyor, yemek->yiyor, demek->diyor). Verified against: turklogic.com postpositions guide, Wikibooks Turkish/Postpositions, tr.wikipedia.org/wiki/Elat (Edat), MEB Edat-Bağlaç-Ünlem material, elon.io Turkish grammar, bubblegum.la gibi guide. See BUILD-NOTES.md for the verification log."
+  },
+  "postpositions": [
+    {
+      "postp": "için",
+      "case": "nom",
+      "pronoun": "gen",
+      "fa": "برای؛ به‌خاطر، برایِ",
+      "en": "for; in order to; because of",
+      "level": "A1",
+      "ex": "Bu kitabı senin için aldım.",
+      "ex_fa": "این کتاب را برای تو خریدم.",
+      "notes": "بعد از مصدر -mAk معنی «برایِ» هدف می‌دهد: «Türkçe öğrenmek için» (برای یادگیری ترکی). بعد از فعل -DIğI هم «چون/به‌خاطر» می‌دهد: «Yağmur yağdığı için gelemedim.»"
+    },
+    {
+      "postp": "gibi",
+      "case": "nom",
+      "pronoun": "gen",
+      "fa": "مثل، مانند؛ انگار",
+      "en": "like, as; as if",
+      "level": "A1",
+      "ex": "O, çocuk gibi koşuyor.",
+      "ex_fa": "او مثل بچه می‌دود.",
+      "notes": "بعد از فعل -mış/-ıyor معنی «انگار» می‌دهد: «Gelmiş gibi davrandı» (طوری رفتار کرد انگار آمده). «dediğim gibi» = همان‌طور که گفتم."
+    },
+    {
+      "postp": "kadar",
+      "case": "nom",
+      "pronoun": "gen",
+      "fa": "به اندازه؛ حدود؛ تا",
+      "en": "as ... as; about; until",
+      "level": "A1",
+      "ex": "Ben senin kadar hızlıyım.",
+      "ex_fa": "من به اندازهٔ تو سریع هستم.",
+      "also_case": "dat",
+      "also_fa": "تا (زمانی/مکانی): «Sabaha kadar çalıştım» (تا صبح کار کردم).",
+      "notes": "دو معنی با دو حالت: مقایسه = اسم ساده (ev kadar)؛ «تا» = حالت -e (eve kadar، sabaha kadar). بعد از عدد+واحد زمانی معنی «حدود» می‌دهد و حالت نمی‌گیرد: «İki saat kadar bekledim» (حدود دو ساعت صبر کردم)."
+    },
+    {
+      "postp": "ile",
+      "case": "nom",
+      "pronoun": "gen",
+      "fa": "با؛ به‌وسیله؛ و",
+      "en": "with; by (means of); and",
+      "level": "A1",
+      "ex": "Arkadaşımla sinemaya gittim.",
+      "ex_fa": "با دوستم به سینما رفتم.",
+      "notes": "هم کلمهٔ جدا («araba ile») و هم پسوند («arabayla»)؛ پسوند هماهنگی دوواکه‌ای دارد و بعد از واکه y واسط می‌گیرد: evle، kitapla، arabayla. بین دو اسم معنی «و» می‌دهد: «Ali ile Ayşe»."
+    },
+    {
+      "postp": "hakkında",
+      "case": "nom",
+      "pronoun": "gen",
+      "fa": "درباره",
+      "en": "about, concerning",
+      "level": "A2",
+      "ex": "Öğretmen, sınav hakkında konuştu.",
+      "ex_fa": "معلم دربارهٔ امتحان صحبت کرد.",
+      "notes": "شکل مالکیتیِ «hak» است (hak + ı + nda)؛ ضمیر قبلش مالکیت می‌گیرد: «senin hakkında»."
+    },
+    {
+      "postp": "yüzünden",
+      "case": "nom",
+      "pronoun": "gen",
+      "fa": "به خاطر (علت منفی)",
+      "en": "because of (negative cause)",
+      "level": "A2",
+      "ex": "Yağmur yüzünden geç kaldık.",
+      "ex_fa": "به خاطر باران دیر کردیم.",
+      "notes": "شکل مالکیتیِ «yüz» است؛ همیشه برای علتِ منفی/نامطلوب: «senin yüzünden» (به خاطر تو — با بار منفی). برای علت خنثی «dolayı» یا «için» به کار می‌رود."
+    },
+    {
+      "postp": "tarafından",
+      "case": "nom",
+      "pronoun": "gen",
+      "fa": "توسط، از طرف",
+      "en": "by (passive agent)",
+      "level": "B1",
+      "ex": "Bu kitap Ali tarafından yazıldı.",
+      "ex_fa": "این کتاب توسط علی نوشته شد.",
+      "notes": "شکل مالکیتیِ «taraf» است؛ فاعل جملهٔ مجهول: «benim tarafımdan» (توسط من)."
+    },
+    {
+      "postp": "boyunca",
+      "case": "nom",
+      "pronoun": null,
+      "fa": "در طول، در سراسر",
+      "en": "along; throughout",
+      "level": "A2",
+      "ex": "Yol boyunca ağaçlar var.",
+      "ex_fa": "در طول جاده درخت هست.",
+      "notes": "با اسم ساده می‌آید: «gün boyunca» (در طول روز)، «yıl boyunca» (در طول سال). با ضمیر به کار نمی‌رود."
+    },
+    {
+      "postp": "vasıtasıyla",
+      "case": "nom",
+      "pronoun": null,
+      "fa": "به‌وسیله (رسمی)",
+      "en": "by means of (formal)",
+      "level": "B1",
+      "ex": "Telefon vasıtasıyla haber verdi.",
+      "ex_fa": "به‌وسیلهٔ تلفن خبر داد.",
+      "notes": "رسمی‌تر از «ile»؛ با اسم ساده می‌آید. با ضمیر به کار نمی‌رود («benim vasıtamla» شکل دیگری است)."
+    },
+    {
+      "postp": "itibarıyla",
+      "case": "nom",
+      "pronoun": null,
+      "fa": "از تاریخ، از ... به بعد (رسمی)",
+      "en": "as of; effective from",
+      "level": "B1",
+      "ex": "Yarın itibarıyla tatil başlıyor.",
+      "ex_fa": "از فردا تعطیلات شروع می‌شود.",
+      "notes": "بیشتر با زمان: «1 Ocak itibarıyla» (از اول ژانویه). با ضمیر به کار نمی‌رود."
+    },
+    {
+      "postp": "bakımından",
+      "case": "nom",
+      "pronoun": null,
+      "fa": "از نظر",
+      "en": "from the point of view of",
+      "level": "B1",
+      "ex": "Sağlık bakımından iyiyim.",
+      "ex_fa": "از نظر سلامتی خوبم.",
+      "notes": "با اسم ساده می‌آید: «fiyat bakımından» (از نظر قیمت). شکل شخص‌دارش «açımdan» است، نه «bakımımdan»."
+    },
+    {
+      "postp": "amacıyla",
+      "case": "nom",
+      "pronoun": null,
+      "fa": "با هدف",
+      "en": "with the aim of",
+      "level": "B1",
+      "ex": "Türkçe öğrenmek amacıyla kursa gidiyorum.",
+      "ex_fa": "با هدف یادگیری ترکی به کلاس می‌روم.",
+      "notes": "با اسم ساده یا مصدر می‌آید: «sağlık amacıyla»، «öğrenmek amacıyla». با ضمیر به کار نمی‌رود."
+    },
+    {
+      "postp": "sırasında",
+      "case": "nom",
+      "pronoun": null,
+      "fa": "در حین، در طول",
+      "en": "during",
+      "level": "A2",
+      "ex": "Ders sırasında telefon çaldı.",
+      "ex_fa": "در حین درس تلفن زنگ زد.",
+      "notes": "با اسم ساده می‌آید: «yemek sırasında» (در حین غذا). با ضمیر به کار نمی‌رود؛ برای «در حینِ او» بگویید «o sırada»."
+    },
+    {
+      "postp": "esnasında",
+      "case": "nom",
+      "pronoun": null,
+      "fa": "در حین (رسمی)",
+      "en": "during (formal)",
+      "level": "B1",
+      "ex": "Sınav esnasında konuşmayın.",
+      "ex_fa": "در حین امتحان صحبت نکنید.",
+      "notes": "رسمی‌تر از «sırasında»؛ با اسم ساده می‌آید. با ضمیر به کار نمی‌رود."
+    },
+    {
+      "postp": "göre",
+      "case": "dat",
+      "pronoun": "dat",
+      "fa": "به نظر، طبق، نسبت به",
+      "en": "according to; in one's opinion; compared with",
+      "level": "A1",
+      "ex": "Bana göre bu film çok güzel.",
+      "ex_fa": "به نظر من این فیلم خیلی قشنگ است.",
+      "notes": "همیشه حالت -e می‌خواهد: «bana göre» نه «benim göre». «habere göre» (طبق خبر)، «İstanbul'a göre» (نسبت به استانبول)."
+    },
+    {
+      "postp": "rağmen",
+      "case": "dat",
+      "pronoun": "dat",
+      "fa": "با وجود، علیرغم",
+      "en": "despite, in spite of",
+      "level": "A2",
+      "ex": "Yağmura rağmen dışarı çıktık.",
+      "ex_fa": "با وجود باران بیرون رفتیم.",
+      "notes": "همیشه حالت -e: «yağmura rağmen»؛ با ضمیر هم حالت -e می‌گیرد: «bana rağmen». بعد از -mA هم می‌آید: «gelmeme rağmen» (با وجود نیامدنم)."
+    },
+    {
+      "postp": "karşı",
+      "case": "dat",
+      "pronoun": "dat",
+      "fa": "در برابر، مقابل؛ نسبت به (احساس)",
+      "en": "against; towards (feelings)",
+      "level": "A2",
+      "ex": "Ona karşı çok nazik.",
+      "ex_fa": "نسبت به او خیلی مهربان است.",
+      "notes": "همیشه حالت -e: «eve karşı» (روبه‌روی خانه)، «ona karşı» (نسبت به او). «karşı» به‌تنهایی صفت/قید هم هست: «karşı ev» (خانهٔ روبه‌رو) — آنجا حرف اضافه نیست."
+    },
+    {
+      "postp": "karşın",
+      "case": "dat",
+      "pronoun": "dat",
+      "fa": "علیرغم (رسمی)",
+      "en": "despite (formal)",
+      "level": "B1",
+      "ex": "Zorluklara karşın başardı.",
+      "ex_fa": "علیرغم سختی‌ها موفق شد.",
+      "notes": "رسمی‌تر از «rağmen»؛ همیشه حالت -e: «bana karşın»."
+    },
+    {
+      "postp": "doğru",
+      "case": "dat",
+      "pronoun": "dat",
+      "fa": "به سمت، به سوی",
+      "en": "towards",
+      "level": "A1",
+      "ex": "Eve doğru yürüdük.",
+      "ex_fa": "به سمت خانه قدم زدیم.",
+      "notes": "همیشه حالت -e: «denize doğru» (به سمت دریا)، «akşama doğru» (نزدیک عصر). «doğru» به‌تنهایی «درست» هم معنی می‌دهد: «Bana doğruyu söyle» — آنجا حرف اضافه نیست."
+    },
+    {
+      "postp": "dair",
+      "case": "dat",
+      "pronoun": "dat",
+      "fa": "درباره (رسمی)",
+      "en": "about, concerning (formal)",
+      "level": "B1",
+      "ex": "Bu konuya dair bir fikrim var.",
+      "ex_fa": "دربارهٔ این موضوع نظری دارم.",
+      "notes": "رسمی‌تر از «hakkında»؛ همیشه حالت -e: «bana dair» (دربارهٔ من)."
+    },
+    {
+      "postp": "dek",
+      "case": "dat",
+      "pronoun": "dat",
+      "fa": "تا (ادبی)",
+      "en": "until (literary)",
+      "level": "B1",
+      "ex": "Sabaha dek uyumadım.",
+      "ex_fa": "تا صبح نخوابیدم.",
+      "notes": "ادبی‌تر از «kadar» در معنی «تا»؛ همیشه حالت -e: «akşama dek»."
+    },
+    {
+      "postp": "değin",
+      "case": "dat",
+      "pronoun": "dat",
+      "fa": "تا، تا به (رسمی)",
+      "en": "until, up to (formal)",
+      "level": "B1",
+      "ex": "Yarına değin bekle.",
+      "ex_fa": "تا فردا صبر کن.",
+      "notes": "رسمی؛ همیشه حالت -e: «bugüne değin» (تا امروز)."
+    },
+    {
+      "postp": "sonra",
+      "case": "abl",
+      "pronoun": "abl",
+      "fa": "بعد از",
+      "en": "after",
+      "level": "A1",
+      "ex": "Dersten sonra eve gittim.",
+      "ex_fa": "بعد از درس به خانه رفتم.",
+      "notes": "با نقطهٔ مرجع حالت -den می‌خواهد: «dersten sonra»؛ با مدتِ بدون حالت «پیش» می‌آید: «üç gün sonra» (سه روز بعد)، «iki saat sonra». بدون متمم قید است: «Sonra gel» (بعد بیا). بعد از فعل به -DIktAn نیاز دارد: «geldikten sonra»."
+    },
+    {
+      "postp": "önce",
+      "case": "abl",
+      "pronoun": "abl",
+      "fa": "قبل از؛ پیش (ago)",
+      "en": "before; ago",
+      "level": "A1",
+      "ex": "Dersten önce kahvaltı yaptım.",
+      "ex_fa": "قبل از درس صبحانه خوردم.",
+      "notes": "با نقطهٔ مرجع حالت -den: «dersten önce»؛ با مدتِ بدون حالت: «üç gün önce» (سه روز پیش). بدون متمم قید است: «Önce kahvaltı yaptım» (اول صبحانه خوردم). بعد از فعل به -mAdAn نیاز دارد: «gelmeden önce»."
+    },
+    {
+      "postp": "beri",
+      "case": "abl",
+      "pronoun": "abl",
+      "fa": "از ... تا حالا، از آن زمان",
+      "en": "since",
+      "level": "A1",
+      "ex": "Sabahtan beri çalışıyorum.",
+      "ex_fa": "از صبح تا حالا کار می‌کنم.",
+      "notes": "همیشه حالت -den: «1990'dan beri»؛ با ضمیر هم حالت -den می‌گیرد: «ondan beri» (از آن زمان). دقت: مدت («سه روز») با «-DIr» گفته می‌شود: «üç gündür» (سه روز است که)، نه «üç gün beri»."
+    },
+    {
+      "postp": "itibaren",
+      "case": "abl",
+      "pronoun": "abl",
+      "fa": "از ... به بعد",
+      "en": "from ... on",
+      "level": "A2",
+      "ex": "Yarından itibaren tatil.",
+      "ex_fa": "از فردا به بعد تعطیل است.",
+      "notes": "همیشه حالت -den: «bugünden itibaren» (از امروز به بعد)، «ondan itibaren». با «beri» اشتباه نشود: «beri» = از گذشته تا حالا؛ «itibaren» = از حالا به بعد."
+    },
+    {
+      "postp": "başka",
+      "case": "abl",
+      "pronoun": "abl",
+      "fa": "غیر از، جز، به‌جز",
+      "en": "other than; except",
+      "level": "A1",
+      "ex": "Senden başka kimse yok.",
+      "ex_fa": "غیر از تو کسی نیست.",
+      "notes": "همیشه حالت -den: «evden başka» (غیر از خانه)، «benden başka». «başka» به‌تنهایی «دیگر» هم هست: «başka bir kitap» (یک کتاب دیگر) — آنجا حرف اضافه نیست."
+    },
+    {
+      "postp": "dolayı",
+      "case": "abl",
+      "pronoun": "abl",
+      "fa": "به دلیل، به خاطر",
+      "en": "because of",
+      "level": "A2",
+      "ex": "Yağmurdan dolayı gelemedim.",
+      "ex_fa": "به دلیل باران نتوانستم بیایم.",
+      "notes": "همیشه حالت -den: «ondan dolayı» (به خاطر او)، «hastalıktan dolayı». برای علت خنثی یا مثبت؛ برای علت منفی «yüzünden» رایج‌تر است."
+    },
+    {
+      "postp": "ötürü",
+      "case": "abl",
+      "pronoun": "abl",
+      "fa": "به دلیل (رسمی)",
+      "en": "because of (formal)",
+      "level": "B1",
+      "ex": "Hastalıktan ötürü okula gitmedi.",
+      "ex_fa": "به دلیل بیماری به مدرسه نرفت.",
+      "notes": "رسمی‌تر از «dolayı»؛ همیشه حالت -den: «ondan ötürü». در زبان روزمره کمتر به کار می‌رود."
+    },
+    {
+      "postp": "yana",
+      "case": "abl",
+      "pronoun": "abl",
+      "fa": "از طرف؛ از ... تا حالا (bu yana)",
+      "en": "from the side of; since (bu yana)",
+      "level": "B1",
+      "ex": "Benden yana bir sorun yok.",
+      "ex_fa": "از طرف من مشکلی نیست.",
+      "notes": "همیشه حالت -den. دو کاربرد: «benden yana» (از طرف من) و عبارت ثابت «bu yana» با زمان: «dünden bu yana» (از دیروز تا حالا). «yana» به‌تنهایی به‌ندرت با زمان می‌آید."
+    }
+  ],
+  "pronouns": {
+    "ben": {
+      "nom": "ben",
+      "acc": "beni",
+      "dat": "bana",
+      "loc": "bende",
+      "abl": "benden",
+      "gen": "benim",
+      "ile": "benimle",
+      "fa": "من"
+    },
+    "sen": {
+      "nom": "sen",
+      "acc": "seni",
+      "dat": "sana",
+      "loc": "sende",
+      "abl": "senden",
+      "gen": "senin",
+      "ile": "seninle",
+      "fa": "تو"
+    },
+    "o": {
+      "nom": "o",
+      "acc": "onu",
+      "dat": "ona",
+      "loc": "onda",
+      "abl": "ondan",
+      "gen": "onun",
+      "ile": "onunla",
+      "fa": "او"
+    },
+    "biz": {
+      "nom": "biz",
+      "acc": "bizi",
+      "dat": "bize",
+      "loc": "bizde",
+      "abl": "bizden",
+      "gen": "bizim",
+      "ile": "bizimle",
+      "fa": "ما"
+    },
+    "siz": {
+      "nom": "siz",
+      "acc": "sizi",
+      "dat": "size",
+      "loc": "sizde",
+      "abl": "sizden",
+      "gen": "sizin",
+      "ile": "sizinle",
+      "fa": "شما"
+    },
+    "onlar": {
+      "nom": "onlar",
+      "acc": "onları",
+      "dat": "onlara",
+      "loc": "onlarda",
+      "abl": "onlardan",
+      "gen": "onların",
+      "ile": "onlarla",
+      "fa": "آن‌ها"
+    },
+    "kim": {
+      "nom": "kim",
+      "acc": "kimi",
+      "dat": "kime",
+      "loc": "kimde",
+      "abl": "kimden",
+      "gen": "kimin",
+      "ile": "kiminle",
+      "fa": "چه کسی"
+    },
+    "bu": {
+      "nom": "bu",
+      "acc": "bunu",
+      "dat": "buna",
+      "loc": "bunda",
+      "abl": "bundan",
+      "gen": "bunun",
+      "ile": "bununla",
+      "fa": "این"
+    },
+    "şu": {
+      "nom": "şu",
+      "acc": "şunu",
+      "dat": "şuna",
+      "loc": "şunda",
+      "abl": "şundan",
+      "gen": "şunun",
+      "ile": "şununla",
+      "fa": "آن"
+    }
+  },
+  "time_words": [
+    {
+      "tr": "sabah",
+      "fa": "صبح",
+      "level": "A1"
+    },
+    {
+      "tr": "akşam",
+      "fa": "عصر، شب",
+      "level": "A1"
+    },
+    {
+      "tr": "gece",
+      "fa": "شب",
+      "level": "A1"
+    },
+    {
+      "tr": "öğle",
+      "fa": "ظهر",
+      "level": "A1"
+    },
+    {
+      "tr": "yarın",
+      "fa": "فردا",
+      "level": "A1"
+    },
+    {
+      "tr": "bugün",
+      "fa": "امروز",
+      "level": "A1"
+    },
+    {
+      "tr": "dün",
+      "fa": "دیروز",
+      "level": "A1"
+    },
+    {
+      "tr": "saat",
+      "fa": "ساعت",
+      "level": "A1",
+      "front": true,
+      "soften": false
+    },
+    {
+      "tr": "dakika",
+      "fa": "دقیقه",
+      "level": "A1"
+    },
+    {
+      "tr": "gün",
+      "fa": "روز",
+      "level": "A1"
+    },
+    {
+      "tr": "hafta",
+      "fa": "هفته",
+      "level": "A1"
+    },
+    {
+      "tr": "ay",
+      "fa": "ماه",
+      "level": "A1"
+    },
+    {
+      "tr": "yıl",
+      "fa": "سال",
+      "level": "A1"
+    },
+    {
+      "tr": "saniye",
+      "fa": "ثانیه",
+      "level": "A2"
+    }
+  ],
+  "weekdays": [
+    {
+      "tr": "Pazartesi",
+      "fa": "دوشنبه",
+      "level": "A1"
+    },
+    {
+      "tr": "Salı",
+      "fa": "سه‌شنبه",
+      "level": "A1"
+    },
+    {
+      "tr": "Çarşamba",
+      "fa": "چهارشنبه",
+      "level": "A1"
+    },
+    {
+      "tr": "Perşembe",
+      "fa": "پنجشنبه",
+      "level": "A1"
+    },
+    {
+      "tr": "Cuma",
+      "fa": "جمعه",
+      "level": "A1"
+    },
+    {
+      "tr": "Cumartesi",
+      "fa": "شنبه",
+      "level": "A1"
+    },
+    {
+      "tr": "Pazar",
+      "fa": "یکشنبه",
+      "level": "A1"
+    }
+  ],
+  "months": [
+    {
+      "tr": "Ocak",
+      "fa": "ژانویه",
+      "level": "A1"
+    },
+    {
+      "tr": "Şubat",
+      "fa": "فوریه",
+      "level": "A1"
+    },
+    {
+      "tr": "Mart",
+      "fa": "مارس",
+      "level": "A1"
+    },
+    {
+      "tr": "Nisan",
+      "fa": "آوریل",
+      "level": "A1"
+    },
+    {
+      "tr": "Mayıs",
+      "fa": "مه",
+      "level": "A1"
+    },
+    {
+      "tr": "Haziran",
+      "fa": "ژوئن",
+      "level": "A1"
+    },
+    {
+      "tr": "Temmuz",
+      "fa": "ژوئیه",
+      "level": "A1"
+    },
+    {
+      "tr": "Ağustos",
+      "fa": "اوت",
+      "level": "A1"
+    },
+    {
+      "tr": "Eylül",
+      "fa": "سپتامبر",
+      "level": "A1"
+    },
+    {
+      "tr": "Ekim",
+      "fa": "اکتبر",
+      "level": "A1"
+    },
+    {
+      "tr": "Kasım",
+      "fa": "نوامبر",
+      "level": "A1"
+    },
+    {
+      "tr": "Aralık",
+      "fa": "دسامبر",
+      "level": "A1"
+    }
+  ],
+  "numbers": [
+    {
+      "tr": "bir",
+      "fa": "یک",
+      "n": 1
+    },
+    {
+      "tr": "iki",
+      "fa": "دو",
+      "n": 2
+    },
+    {
+      "tr": "üç",
+      "fa": "سه",
+      "n": 3
+    },
+    {
+      "tr": "dört",
+      "fa": "چهار",
+      "n": 4
+    },
+    {
+      "tr": "beş",
+      "fa": "پنج",
+      "n": 5
+    },
+    {
+      "tr": "altı",
+      "fa": "شش",
+      "n": 6
+    },
+    {
+      "tr": "yedi",
+      "fa": "هفت",
+      "n": 7
+    },
+    {
+      "tr": "sekiz",
+      "fa": "هشت",
+      "n": 8
+    },
+    {
+      "tr": "dokuz",
+      "fa": "نه",
+      "n": 9
+    },
+    {
+      "tr": "on",
+      "fa": "ده",
+      "n": 10
+    },
+    {
+      "tr": "yirmi",
+      "fa": "بیست",
+      "n": 20
+    },
+    {
+      "tr": "otuz",
+      "fa": "سی",
+      "n": 30
+    },
+    {
+      "tr": "kırk",
+      "fa": "چهل",
+      "n": 40
+    },
+    {
+      "tr": "elli",
+      "fa": "پنجاه",
+      "n": 50
+    },
+    {
+      "tr": "altmış",
+      "fa": "شصت",
+      "n": 60
+    },
+    {
+      "tr": "yetmiş",
+      "fa": "هفتاد",
+      "n": 70
+    },
+    {
+      "tr": "seksen",
+      "fa": "هشتاد",
+      "n": 80
+    },
+    {
+      "tr": "doksan",
+      "fa": "نود",
+      "n": 90
+    },
+    {
+      "tr": "yüz",
+      "fa": "صد",
+      "n": 100
+    }
+  ],
+  "nouns": [
+    {
+      "tr": "ev",
+      "fa": "خانه",
+      "level": "A1"
+    },
+    {
+      "tr": "okul",
+      "fa": "مدرسه",
+      "level": "A1"
+    },
+    {
+      "tr": "kitap",
+      "fa": "کتاب",
+      "level": "A1",
+      "stem_v": "kitab"
+    },
+    {
+      "tr": "araba",
+      "fa": "ماشین",
+      "level": "A1"
+    },
+    {
+      "tr": "masa",
+      "fa": "میز",
+      "level": "A1"
+    },
+    {
+      "tr": "sandalye",
+      "fa": "صندلی",
+      "level": "A1"
+    },
+    {
+      "tr": "kapı",
+      "fa": "در",
+      "level": "A1"
+    },
+    {
+      "tr": "pencere",
+      "fa": "پنجره",
+      "level": "A1"
+    },
+    {
+      "tr": "oda",
+      "fa": "اتاق",
+      "level": "A1"
+    },
+    {
+      "tr": "mutfak",
+      "fa": "آشپزخانه",
+      "level": "A1"
+    },
+    {
+      "tr": "banyo",
+      "fa": "حمام",
+      "level": "A1"
+    },
+    {
+      "tr": "yatak",
+      "fa": "تخت",
+      "level": "A1"
+    },
+    {
+      "tr": "telefon",
+      "fa": "تلفن",
+      "level": "A1"
+    },
+    {
+      "tr": "bilgisayar",
+      "fa": "کامپیوتر",
+      "level": "A1"
+    },
+    {
+      "tr": "televizyon",
+      "fa": "تلویزیون",
+      "level": "A1"
+    },
+    {
+      "tr": "kalem",
+      "fa": "خودکار، مداد",
+      "level": "A1"
+    },
+    {
+      "tr": "defter",
+      "fa": "دفتر",
+      "level": "A1"
+    },
+    {
+      "tr": "çanta",
+      "fa": "کیف",
+      "level": "A1"
+    },
+    {
+      "tr": "ayakkabı",
+      "fa": "کفش",
+      "level": "A1"
+    },
+    {
+      "tr": "elbise",
+      "fa": "لباس",
+      "level": "A1"
+    },
+    {
+      "tr": "gömlek",
+      "fa": "پیراهن",
+      "level": "A1"
+    },
+    {
+      "tr": "pantolon",
+      "fa": "شلوار",
+      "level": "A1"
+    },
+    {
+      "tr": "şapka",
+      "fa": "کلاه",
+      "level": "A1"
+    },
+    {
+      "tr": "gözlük",
+      "fa": "عینک",
+      "level": "A1"
+    },
+    {
+      "tr": "saat",
+      "fa": "ساعت",
+      "level": "A1",
+      "front": true,
+      "soften": false
+    },
+    {
+      "tr": "anahtar",
+      "fa": "کلید",
+      "level": "A1"
+    },
+    {
+      "tr": "para",
+      "fa": "پول",
+      "level": "A1"
+    },
+    {
+      "tr": "cüzdan",
+      "fa": "کیف پول",
+      "level": "A2"
+    },
+    {
+      "tr": "dolap",
+      "fa": "کمد",
+      "level": "A1",
+      "stem_v": "dolab"
+    },
+    {
+      "tr": "market",
+      "fa": "سوپرمارکت",
+      "level": "A1"
+    },
+    {
+      "tr": "bakkal",
+      "fa": "بقالی",
+      "level": "A2"
+    },
+    {
+      "tr": "restoran",
+      "fa": "رستوران",
+      "level": "A1"
+    },
+    {
+      "tr": "kafe",
+      "fa": "کافه",
+      "level": "A1"
+    },
+    {
+      "tr": "otel",
+      "fa": "هتل",
+      "level": "A1"
+    },
+    {
+      "tr": "hastane",
+      "fa": "بیمارستان",
+      "level": "A1"
+    },
+    {
+      "tr": "eczane",
+      "fa": "داروخانه",
+      "level": "A2"
+    },
+    {
+      "tr": "banka",
+      "fa": "بانک",
+      "level": "A1"
+    },
+    {
+      "tr": "park",
+      "fa": "پارک",
+      "level": "A1"
+    },
+    {
+      "tr": "sokak",
+      "fa": "خیابان",
+      "level": "A1"
+    },
+    {
+      "tr": "cadde",
+      "fa": "خیابان بزرگ",
+      "level": "A2"
+    },
+    {
+      "tr": "köprü",
+      "fa": "پل",
+      "level": "A1"
+    },
+    {
+      "tr": "istasyon",
+      "fa": "ایستگاه",
+      "level": "A1"
+    },
+    {
+      "tr": "havaalanı",
+      "fa": "فرودگاه",
+      "level": "A1"
+    },
+    {
+      "tr": "şehir",
+      "fa": "شهر",
+      "level": "A1",
+      "drop": true
+    },
+    {
+      "tr": "köy",
+      "fa": "روستا",
+      "level": "A1"
+    },
+    {
+      "tr": "ülke",
+      "fa": "کشور",
+      "level": "A1"
+    },
+    {
+      "tr": "durak",
+      "fa": "ایستگاه (اتوبوس)",
+      "level": "A2"
+    },
+    {
+      "tr": "fabrika",
+      "fa": "کارخانه",
+      "level": "A2"
+    },
+    {
+      "tr": "ofis",
+      "fa": "اداره",
+      "level": "A1"
+    },
+    {
+      "tr": "dükkan",
+      "fa": "مغازه",
+      "level": "A2"
+    },
+    {
+      "tr": "tren",
+      "fa": "قطار",
+      "level": "A1"
+    },
+    {
+      "tr": "otobüs",
+      "fa": "اتوبوس",
+      "level": "A1"
+    },
+    {
+      "tr": "uçak",
+      "fa": "هواپیما",
+      "level": "A1"
+    },
+    {
+      "tr": "gemi",
+      "fa": "کشتی",
+      "level": "A1"
+    },
+    {
+      "tr": "bisiklet",
+      "fa": "دوچرخه",
+      "level": "A1"
+    },
+    {
+      "tr": "taksi",
+      "fa": "تاکسی",
+      "level": "A1"
+    },
+    {
+      "tr": "deniz",
+      "fa": "دریا",
+      "level": "A1"
+    },
+    {
+      "tr": "dağ",
+      "fa": "کوه",
+      "level": "A1"
+    },
+    {
+      "tr": "orman",
+      "fa": "جنگل",
+      "level": "A1"
+    },
+    {
+      "tr": "nehir",
+      "fa": "رودخانه",
+      "level": "A2"
+    },
+    {
+      "tr": "göl",
+      "fa": "دریاچه",
+      "level": "A2"
+    },
+    {
+      "tr": "plaj",
+      "fa": "ساحل",
+      "level": "A1"
+    },
+    {
+      "tr": "güneş",
+      "fa": "خورشید",
+      "level": "A1"
+    },
+    {
+      "tr": "ay",
+      "fa": "ماه؛ ماه (تقویمی)",
+      "level": "A1"
+    },
+    {
+      "tr": "yıldız",
+      "fa": "ستاره",
+      "level": "A1"
+    },
+    {
+      "tr": "yağmur",
+      "fa": "باران",
+      "level": "A1"
+    },
+    {
+      "tr": "kar",
+      "fa": "برف",
+      "level": "A1"
+    },
+    {
+      "tr": "rüzgar",
+      "fa": "باد",
+      "level": "A1"
+    },
+    {
+      "tr": "bulut",
+      "fa": "ابر",
+      "level": "A2"
+    },
+    {
+      "tr": "ağaç",
+      "fa": "درخت",
+      "level": "A1",
+      "stem_v": "ağac"
+    },
+    {
+      "tr": "çiçek",
+      "fa": "گل",
+      "level": "A1"
+    },
+    {
+      "tr": "yol",
+      "fa": "جاده، راه",
+      "level": "A1"
+    },
+    {
+      "tr": "bahar",
+      "fa": "بهار",
+      "level": "A1"
+    },
+    {
+      "tr": "yaz",
+      "fa": "تابستان",
+      "level": "A1"
+    },
+    {
+      "tr": "sonbahar",
+      "fa": "پاییز",
+      "level": "A1"
+    },
+    {
+      "tr": "kış",
+      "fa": "زمستان",
+      "level": "A1"
+    },
+    {
+      "tr": "sabah",
+      "fa": "صبح",
+      "level": "A1"
+    },
+    {
+      "tr": "akşam",
+      "fa": "عصر، شب",
+      "level": "A1"
+    },
+    {
+      "tr": "gece",
+      "fa": "شب",
+      "level": "A1"
+    },
+    {
+      "tr": "öğle",
+      "fa": "ظهر",
+      "level": "A1"
+    },
+    {
+      "tr": "gün",
+      "fa": "روز",
+      "level": "A1"
+    },
+    {
+      "tr": "hafta",
+      "fa": "هفته",
+      "level": "A1"
+    },
+    {
+      "tr": "yıl",
+      "fa": "سال",
+      "level": "A1"
+    },
+    {
+      "tr": "dakika",
+      "fa": "دقیقه",
+      "level": "A1"
+    },
+    {
+      "tr": "vakit",
+      "fa": "وقت",
+      "level": "A2",
+      "drop": true
+    },
+    {
+      "tr": "ders",
+      "fa": "درس",
+      "level": "A1"
+    },
+    {
+      "tr": "sınav",
+      "fa": "امتحان",
+      "level": "A1"
+    },
+    {
+      "tr": "ödev",
+      "fa": "تکلیف",
+      "level": "A1"
+    },
+    {
+      "tr": "tatil",
+      "fa": "تعطیلات",
+      "level": "A1"
+    },
+    {
+      "tr": "öğretmen",
+      "fa": "معلم",
+      "level": "A1"
+    },
+    {
+      "tr": "öğrenci",
+      "fa": "دانش‌آموز، دانشجو",
+      "level": "A1"
+    },
+    {
+      "tr": "arkadaş",
+      "fa": "دوست",
+      "level": "A1"
+    },
+    {
+      "tr": "aile",
+      "fa": "خانواده",
+      "level": "A1"
+    },
+    {
+      "tr": "anne",
+      "fa": "مادر",
+      "level": "A1"
+    },
+    {
+      "tr": "baba",
+      "fa": "پدر",
+      "level": "A1"
+    },
+    {
+      "tr": "kardeş",
+      "fa": "خواهر، برادر",
+      "level": "A1"
+    },
+    {
+      "tr": "abla",
+      "fa": "خواهر بزرگ",
+      "level": "A1"
+    },
+    {
+      "tr": "abi",
+      "fa": "برادر بزرگ",
+      "level": "A1"
+    },
+    {
+      "tr": "çocuk",
+      "fa": "بچه",
+      "level": "A1"
+    },
+    {
+      "tr": "adam",
+      "fa": "مرد",
+      "level": "A1"
+    },
+    {
+      "tr": "kadın",
+      "fa": "زن",
+      "level": "A1"
+    },
+    {
+      "tr": "insan",
+      "fa": "انسان",
+      "level": "A1"
+    },
+    {
+      "tr": "doktor",
+      "fa": "دکتر",
+      "level": "A1"
+    },
+    {
+      "tr": "hemşire",
+      "fa": "پرستار",
+      "level": "A2"
+    },
+    {
+      "tr": "polis",
+      "fa": "پلیس",
+      "level": "A1"
+    },
+    {
+      "tr": "aşçı",
+      "fa": "آشپز",
+      "level": "A2"
+    },
+    {
+      "tr": "garson",
+      "fa": "گارسون",
+      "level": "A2"
+    },
+    {
+      "tr": "kedi",
+      "fa": "گربه",
+      "level": "A1"
+    },
+    {
+      "tr": "köpek",
+      "fa": "سگ",
+      "level": "A1"
+    },
+    {
+      "tr": "kuş",
+      "fa": "پرنده",
+      "level": "A1"
+    },
+    {
+      "tr": "balık",
+      "fa": "ماهی",
+      "level": "A1"
+    },
+    {
+      "tr": "ekmek",
+      "fa": "نان",
+      "level": "A1"
+    },
+    {
+      "tr": "su",
+      "fa": "آب",
+      "level": "A1",
+      "special": "su"
+    },
+    {
+      "tr": "süt",
+      "fa": "شیر",
+      "level": "A1"
+    },
+    {
+      "tr": "kahve",
+      "fa": "قهوه",
+      "level": "A1"
+    },
+    {
+      "tr": "çay",
+      "fa": "چای",
+      "level": "A1"
+    },
+    {
+      "tr": "yemek",
+      "fa": "غذا",
+      "level": "A1"
+    },
+    {
+      "tr": "elma",
+      "fa": "سیب",
+      "level": "A1"
+    },
+    {
+      "tr": "portakal",
+      "fa": "پرتقال",
+      "level": "A1"
+    },
+    {
+      "tr": "muz",
+      "fa": "موز",
+      "level": "A1"
+    },
+    {
+      "tr": "et",
+      "fa": "گوشت",
+      "level": "A1"
+    },
+    {
+      "tr": "tavuk",
+      "fa": "مرغ",
+      "level": "A1"
+    },
+    {
+      "tr": "peynir",
+      "fa": "پنیر",
+      "level": "A1"
+    },
+    {
+      "tr": "şeker",
+      "fa": "شکر",
+      "level": "A1"
+    },
+    {
+      "tr": "tuz",
+      "fa": "نمک",
+      "level": "A1"
+    },
+    {
+      "tr": "pilav",
+      "fa": "پلو",
+      "level": "A1"
+    },
+    {
+      "tr": "çorba",
+      "fa": "سوپ",
+      "level": "A1"
+    },
+    {
+      "tr": "salata",
+      "fa": "سالاد",
+      "level": "A1"
+    },
+    {
+      "tr": "dondurma",
+      "fa": "بستنی",
+      "level": "A1"
+    },
+    {
+      "tr": "film",
+      "fa": "فیلم",
+      "level": "A1"
+    },
+    {
+      "tr": "müzik",
+      "fa": "موسیقی",
+      "level": "A1"
+    },
+    {
+      "tr": "şarkı",
+      "fa": "آهنگ",
+      "level": "A1"
+    },
+    {
+      "tr": "spor",
+      "fa": "ورزش",
+      "level": "A1"
+    },
+    {
+      "tr": "futbol",
+      "fa": "فوتبال",
+      "level": "A1"
+    },
+    {
+      "tr": "iş",
+      "fa": "کار",
+      "level": "A1"
+    },
+    {
+      "tr": "hediye",
+      "fa": "هدیه",
+      "level": "A1"
+    },
+    {
+      "tr": "mektup",
+      "fa": "نامه",
+      "level": "A1"
+    },
+    {
+      "tr": "fotoğraf",
+      "fa": "عکس",
+      "level": "A1"
+    },
+    {
+      "tr": "gazete",
+      "fa": "روزنامه",
+      "level": "A1"
+    },
+    {
+      "tr": "haber",
+      "fa": "خبر",
+      "level": "A1"
+    },
+    {
+      "tr": "soru",
+      "fa": "سؤال",
+      "level": "A1"
+    },
+    {
+      "tr": "cevap",
+      "fa": "جواب",
+      "level": "A1",
+      "stem_v": "cevab"
+    },
+    {
+      "tr": "problem",
+      "fa": "مشکل",
+      "level": "A1"
+    },
+    {
+      "tr": "hesap",
+      "fa": "حساب",
+      "level": "A2",
+      "stem_v": "hesab"
+    },
+    {
+      "tr": "sebep",
+      "fa": "دلیل",
+      "level": "A2",
+      "stem_v": "sebeb"
+    },
+    {
+      "tr": "renk",
+      "fa": "رنگ",
+      "level": "A1",
+      "stem_v": "reng"
+    },
+    {
+      "tr": "resim",
+      "fa": "نقاشی، عکس",
+      "level": "A1",
+      "drop": true
+    },
+    {
+      "tr": "isim",
+      "fa": "اسم",
+      "level": "A1",
+      "drop": true
+    },
+    {
+      "tr": "hayat",
+      "fa": "زندگی",
+      "level": "A1",
+      "soften": false
+    },
+    {
+      "tr": "dikkat",
+      "fa": "توجه",
+      "level": "A2",
+      "front": true,
+      "soften": false
+    },
+    {
+      "tr": "İstanbul",
+      "fa": "استانبول",
+      "level": "A1",
+      "proper": true
+    },
+    {
+      "tr": "Ankara",
+      "fa": "آنکارا",
+      "level": "A1",
+      "proper": true
+    },
+    {
+      "tr": "İzmir",
+      "fa": "ازمیر",
+      "level": "A1",
+      "proper": true
+    },
+    {
+      "tr": "Türkiye",
+      "fa": "ترکیه",
+      "level": "A1",
+      "proper": true
+    },
+    {
+      "tr": "Ali",
+      "fa": "علی (اسم)",
+      "level": "A1",
+      "proper": true
+    },
+    {
+      "tr": "Ayşe",
+      "fa": "عایشه (اسم)",
+      "level": "A1",
+      "proper": true
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "gelmek",
+      "stem": "gel",
+      "fa": "آمدن",
+      "level": "A1"
+    },
+    {
+      "inf": "gitmek",
+      "stem": "git",
+      "fa": "رفتن",
+      "level": "A1",
+      "yor_stem": "gid"
+    },
+    {
+      "inf": "okumak",
+      "stem": "oku",
+      "fa": "خواندن",
+      "level": "A1"
+    },
+    {
+      "inf": "yazmak",
+      "stem": "yaz",
+      "fa": "نوشتن",
+      "level": "A1"
+    },
+    {
+      "inf": "yemek",
+      "stem": "ye",
+      "fa": "خوردن",
+      "level": "A1",
+      "yor_stem": "yi"
+    },
+    {
+      "inf": "içmek",
+      "stem": "iç",
+      "fa": "نوشیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "yapmak",
+      "stem": "yap",
+      "fa": "کردن، ساختن",
+      "level": "A1"
+    },
+    {
+      "inf": "başlamak",
+      "stem": "başla",
+      "fa": "شروع کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "bitmek",
+      "stem": "bit",
+      "fa": "تمام شدن",
+      "level": "A1"
+    },
+    {
+      "inf": "konuşmak",
+      "stem": "konuş",
+      "fa": "صحبت کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "çalışmak",
+      "stem": "çalış",
+      "fa": "کار کردن، درس خواندن",
+      "level": "A1"
+    },
+    {
+      "inf": "uyumak",
+      "stem": "uyu",
+      "fa": "خوابیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "kalkmak",
+      "stem": "kalk",
+      "fa": "بلند شدن",
+      "level": "A1"
+    },
+    {
+      "inf": "oturmak",
+      "stem": "otur",
+      "fa": "نشستن",
+      "level": "A1"
+    },
+    {
+      "inf": "almak",
+      "stem": "al",
+      "fa": "گرفتن، خریدن",
+      "level": "A1"
+    },
+    {
+      "inf": "vermek",
+      "stem": "ver",
+      "fa": "دادن",
+      "level": "A1"
+    },
+    {
+      "inf": "görmek",
+      "stem": "gör",
+      "fa": "دیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "duymak",
+      "stem": "duy",
+      "fa": "شنیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "bilmek",
+      "stem": "bil",
+      "fa": "دانستن",
+      "level": "A1"
+    },
+    {
+      "inf": "istemek",
+      "stem": "iste",
+      "fa": "خواستن",
+      "level": "A1"
+    },
+    {
+      "inf": "sevmek",
+      "stem": "sev",
+      "fa": "دوست داشتن",
+      "level": "A1"
+    },
+    {
+      "inf": "beklemek",
+      "stem": "bekle",
+      "fa": "منتظر ماندن",
+      "level": "A1"
+    },
+    {
+      "inf": "dönmek",
+      "stem": "dön",
+      "fa": "برگشتن",
+      "level": "A2"
+    },
+    {
+      "inf": "çıkmak",
+      "stem": "çık",
+      "fa": "بیرون رفتن",
+      "level": "A1"
+    },
+    {
+      "inf": "girmek",
+      "stem": "gir",
+      "fa": "وارد شدن",
+      "level": "A1"
+    },
+    {
+      "inf": "açmak",
+      "stem": "aç",
+      "fa": "باز کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "kapatmak",
+      "stem": "kapat",
+      "fa": "بستن",
+      "level": "A1"
+    },
+    {
+      "inf": "öğrenmek",
+      "stem": "öğren",
+      "fa": "یاد گرفتن",
+      "level": "A1"
+    },
+    {
+      "inf": "öğretmek",
+      "stem": "öğret",
+      "fa": "یاد دادن",
+      "level": "A2"
+    },
+    {
+      "inf": "oynamak",
+      "stem": "oyna",
+      "fa": "بازی کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "yüzmek",
+      "stem": "yüz",
+      "fa": "شنا کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "koşmak",
+      "stem": "koş",
+      "fa": "دویدن",
+      "level": "A1"
+    },
+    {
+      "inf": "yürümek",
+      "stem": "yürü",
+      "fa": "قدم زدن",
+      "level": "A1"
+    },
+    {
+      "inf": "dinlemek",
+      "stem": "dinle",
+      "fa": "گوش دادن",
+      "level": "A1"
+    },
+    {
+      "inf": "izlemek",
+      "stem": "izle",
+      "fa": "تماشا کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "anlamak",
+      "stem": "anla",
+      "fa": "فهمیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "unutmak",
+      "stem": "unut",
+      "fa": "فراموش کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "hatırlamak",
+      "stem": "hatırla",
+      "fa": "به یاد آوردن",
+      "level": "A2"
+    },
+    {
+      "inf": "aramak",
+      "stem": "ara",
+      "fa": "جستجو کردن، زنگ زدن",
+      "level": "A2"
+    },
+    {
+      "inf": "bulmak",
+      "stem": "bul",
+      "fa": "پیدا کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "pişirmek",
+      "stem": "pişir",
+      "fa": "پختن",
+      "level": "A2"
+    },
+    {
+      "inf": "yıkamak",
+      "stem": "yıka",
+      "fa": "شستن",
+      "level": "A2"
+    },
+    {
+      "inf": "giymek",
+      "stem": "giy",
+      "fa": "پوشیدن",
+      "level": "A2"
+    },
+    {
+      "inf": "demek",
+      "stem": "de",
+      "fa": "گفتن",
+      "level": "A1",
+      "yor_stem": "di"
+    },
+    {
+      "inf": "satmak",
+      "stem": "sat",
+      "fa": "فروختن",
+      "level": "A2"
+    },
+    {
+      "inf": "temizlemek",
+      "stem": "temizle",
+      "fa": "تمیز کردن",
+      "level": "A2"
+    }
+  ]
+}
