@@ -1,0 +1,91 @@
+---
+description: Turkish postpositions for Persian speakers — never guess a postposition or a case; look it up with the deterministic tool, apply the pronoun asymmetry (benim için / bana göre / benden sonra), and check learner sentences for postposition errors. Apply whenever Turkish text is written or corrected for Persian-speaking learners.
+globs: "**/*.{md,txt,json,yaml,yml}"
+alwaysApply: false
+---
+
+# Turkish postpositions for Persian speakers — look it up, never guess it
+
+## The contract
+
+1. **Never guess a postposition.** When Turkish text is on the table, run
+   the checker (zero-dependency, pure stdlib):
+
+   ```bash
+   python3 scripts/turkish_postpositions.py lookup <postposition> [--json]
+   python3 scripts/turkish_postpositions.py pron <person> <postposition> [--json]
+   python3 scripts/turkish_postpositions.py ile <noun> [--json]
+   python3 scripts/turkish_postpositions.py case <noun> <postposition> [--json]
+   ```
+
+   `lookup` prints the case a postposition governs, its Persian
+   meaning, an example, and the correct pronoun forms. `pron`
+   prints the correct pronoun form (`ben sonra` → `benden sonra`).
+   `ile` prints the attached -le/-la form (`araba` → `arabayla`).
+   `case` prints the correct complement form (`kitap göre` →
+   `kitaba göre`).
+   Exit codes: `0` = found · `1` = not in the list · `2` = usage error.
+
+2. **Check learner sentences conservatively.** The checker only flags
+   what it can decide — nine error classes:
+
+   ```bash
+   python3 scripts/turkish_postpositions.py check "Ben için geldim" [--json]
+   # → [TPP-01] «için» با ضمیر حالت مالکیت می‌خواهد: «benim için»، نه «Ben için».
+   #   درستش: Benim için geldim.
+   ```
+
+   | ID | What it catches | Example |
+   |---|---|---|
+   | TPP-01 | wrong pronoun case before a postposition | `ben için` → `benim için`, `benim göre` → `bana göre`, `onların için` → `onlar için` |
+   | TPP-02 | wrong noun case before a nominative postposition | `eve için` → `ev için` |
+   | TPP-03 | wrong noun case before a dative postposition | `ev göre` → `eve göre` |
+   | TPP-04 | wrong noun case before an ablative postposition | `ders sonra` → `dersten sonra` |
+   | TPP-05 | ile suffix: wrong harmony or missing buffer y | `kitaple` → `kitapla`, `arabala` → `arabayla`, `benle` → `benimle` |
+   | TPP-06 | kadar as "until" without its dative | `sabah kadar` → `sabaha kadar` |
+   | TPP-07 | wrong noun case before a possessive-type postposition | `eve hakkında` → `ev hakkında` |
+   | TPP-08 | kadar with a wrong case (two senses, no auto-fix) | `evden kadar` → `ev kadar` / `eve kadar` |
+   | TPP-09 | finite verb before sonra/önce | `geldi sonra` → `geldikten sonra`, `geldi önce` → `gelmeden önce` |
+
+   `fix` applies the corrections and re-checks; it stops at an
+   ambiguous fix and lists the options instead of guessing.
+   Exit codes: `0` = no findings · `1` = findings · `2` = usage error.
+   **No finding is not a proof of correctness** — say that when
+   reporting.
+
+3. **The rules that matter most.**
+   - The pronoun asymmetry: `benim için` (genitive) but `bana göre`
+     (dative) but `benden sonra` (ablative). **Onlar is the
+     exception:** `onlar için`, never `*onların için`.
+   - Three groups: nominative (için, gibi, kadar-comparison, ile,
+     hakkında, yüzünden, tarafından), dative (göre, rağmen, karşı,
+     doğru, dair, dek, değin, kadar-until), ablative (sonra, önce,
+     beri, itibaren, başka, dolayı, ötürü, yana).
+   - `kadar` is two postpositions in one word: comparison takes a
+     bare noun (`ev kadar`), "until" takes the dative
+     (`sabaha kadar`).
+   - `ile` as a suffix harmonizes and takes buffer y after vowels:
+     `evle`, `kitapla`, `arabayla`, `suyla`.
+   - Durations take no case: `üç gün önce`, `iki saat sonra`,
+     `iki saat kadar` (about two hours) — never "correct" them.
+   - After a verb: `geldikten sonra`, `gelmeden önce`,
+     `gelmek için`, `gelmiş gibi` (as if).
+
+4. **Drill and export.** `quiz [--n 5] [--level A1] [--seed N]
+   [--answers a,b,c]` runs an interactive drill; `anki [--level A1]
+   [--kind postpositions|pronouns|nouns|ile|time|verbs|all]
+   [--out cards.tsv]` exports Anki-importable TSV (1,069 cards).
+
+## Know the limits — and say them
+
+- The curated list is A1–B1 core vocabulary (30 postpositions,
+  v1.0.0). It does not replace a dictionary for postpositions
+  outside it.
+- The sentence checker handles simple sentences with a known noun,
+  pronoun, time word or number before the postposition. Complex
+  sentences are left alone rather than guessed.
+- A possessive reading (`evi için` = for his house) is left alone;
+  quoted text, bare adverbs (`Sonra gel`) and verb clauses
+  (`geldikten sonra`, `gelmek için`) are left alone.
+- This is a deterministic reference, not a teacher: it cannot judge
+  style, word choice or whether a sentence sounds natural.
